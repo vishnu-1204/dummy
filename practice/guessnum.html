@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the number</title>
+    <h1>Guess the number</h1>
+</head>
+<body>
+    <input type="text" class="js-input">
+    <button onclick="guessNumber()">Check</button>
+    <p class="result">result</p>
+    <p class="js-score">score : 10</p>
+    <script>
+        var randomnum = Math.floor(Math.random()*10)
+        console.log(randomnum)
+        var score = document.querySelector(".js-score")
+        var totalscore = 10
+        function guessNumber(){
+            const userGuess = document.querySelector('.js-input')
+            const result = document.querySelector('.result')
+            if(randomnum == Number(userGuess.value)){
+                result.innerHTML ="Right"
+                alert("You won")
+            }
+            else{
+                result.innerHTML = "Wrong"
+                totalscore-=1
+                score.innerHTML = `score : ${totalscore}`
+            }
+        }
+        
+    </script>
+</body>
+</html>

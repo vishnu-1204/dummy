@@ -1,0 +1,35 @@
+ .js-grid{
+            display: grid;
+             grid-template-columns: 200px 150px 100px;
+             margin-bottom: 20px;
+             column-gap: 10px;
+             align-items: center;
+        }
+        .js-todo-grid{
+            display: grid;
+            grid-template-columns: 200px 150px 100px;
+            column-gap: 10px;
+            row-gap: 15px;
+            align-items: center;
+        }
+        .js-input-due-date{
+            width: 150px;
+        }
+        .add-button{
+            width: 100px;
+            background-color: rgb(41, 216, 41);
+            border: none;
+            border: 1px solid rgb(41, 216, 41);
+            color: white;
+            cursor: pointer;
+            padding: 3px;
+        }
+        .delete-button{
+            width: 100px;
+            background-color: rgb(119, 38, 38);
+            border: none;
+            border: 1px solid rgb(119, 38, 38);
+            color: white;
+            cursor: pointer;
+            padding: 3px;
+        }

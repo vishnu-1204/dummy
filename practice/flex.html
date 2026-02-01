@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex Box</title>
+    <h1 class="text">Flexbox</h1>
+    <style>
+        .text{
+            text-align: center;;
+        }
+        .container{
+            display: flex;
+            border : 1px solid black;
+            width: 98%;
+            padding: 10px;
+            justify-content: space-around;
+            align-items: center;
+            flex-direction: row-reverse;
+        }
+        .container-element1{
+            border: 1px solid black;
+            background-color: red;
+            width: 20px;
+            display: flex;
+            justify-content: center;
+            border-radius: 5px;
+            padding: 8px
+        }
+        .container-element2{
+            border: 1px solid black;
+            background-color: rgb(24, 140, 218);
+            width: 20px;
+            display: flex;
+            justify-content: center;
+            border-radius: 5px;
+            padding: 8px
+        }
+        .container-element3{
+            border: 1px solid black;
+            background-color: rgb(238, 215, 9);
+            width: 20px;
+            display: flex;
+            justify-content: center;
+            border-radius: 5px;
+            padding: 8px
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="container-element1">1</div>
+        <div class="container-element2">2</div>
+        <div class="container-element3">3</div>
+    </div>
+</body>
+</html>

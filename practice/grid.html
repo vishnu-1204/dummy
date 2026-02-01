@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+
+    <style>
+        nav{
+            display: grid;
+            row-gap: 20px;
+        }
+        .grid-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 10px;
+        }
+        .grid-item{
+            padding: 30px 20px 30px 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="grid-container">
+        <div class="grid-item" style="background-color: rgb(247, 223, 8);">Iron Man</div>
+        <div class="grid-item" style="background-color: rgb(211, 17, 17);">Captain America</div>
+        <div class="grid-item" style="background-color: rgb(40, 24, 184);">Thor</div>
+    </div>
+
+     <div class="grid-container">
+        <div class="grid-item" style="background-color: rgb(247, 223, 8);">Iron Man</div>
+        <div class="grid-item" style="background-color: rgb(211, 17, 17);">Captain America</div>
+        <div class="grid-item" style="background-color: rgb(40, 24, 184);">Thor</div>
+    </div>
+    </nav>
+</body>
+</html>

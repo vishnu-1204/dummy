@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" class="txt-box-1">
+    <input type="text" class="txt-box-2">
+
+    <button onclick="addNum()">Add</button>
+
+    <p class="Result"></p>
+    <p class="Result2"></p>
+    <p class="Result3"></p>
+    <p class="Result4"></p>
+    <p class="Result5"></p>
+    <script>
+        /*
+        for(let i=0;i<100;i++){
+            console.log("CSK")
+        }
+
+        for(let i = 0;i<10;i++){
+            if(i == 5){
+                break
+            }
+            console.log(i)
+        }
+        for(let i=20;i>=0;i--){
+            if(i == 15){
+                continue
+            }
+            document.write(i + "<br>")
+        }
+
+        function add(num,value){
+            console.log(num+value)
+        }
+        add(4,5)
+
+        var Objects = {
+            name : 'Vishnu',
+            age : 20,
+            Born : {
+                DOB : '12.04.2005',
+                Place : 'Arakkonam'
+            }
+        }
+
+        console.log(Objects.name)
+        console.log(Objects.age)
+        console.log(Objects.Born.DOB)
+        console.log(Objects.Born.Place)
+        */
+        function addNum(){
+            var txtBox1 = document.querySelector('.txt-box-1')
+            let inputBox1 = txtBox1.value
+            var txtBox2 = document.querySelector('.txt-box-2')
+            let inputBox2 = txtBox2.value
+            document.querySelector('.Result').innerHTML = Number(inputBox1) + Number(inputBox2)
+            document.querySelector('.Result2').innerHTML = Number(inputBox1) - Number(inputBox2)
+            document.querySelector('.Result3').innerHTML = Number(inputBox1) * Number(inputBox2)
+            document.querySelector('.Result4').innerHTML = Number(inputBox1) / Number(inputBox2)
+            document.querySelector('.Result5').innerHTML = Number(inputBox1) % Number(inputBox2)
+        }
+
+    </script>
+</body>
+</html>

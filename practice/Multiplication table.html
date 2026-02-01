@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table</title>
+</head>
+<body>
+    <input type="text" class="js-input">
+    <button class="check-button" onclick="multiplcationTable()">Check</button>
+    <script>
+        function multiplcationTable(){
+            const inputElement = document.querySelector('.js-input')
+            let userInput = inputElement.value 
+            for(let i = 1 ; i < userInput ; i++){
+                for(let j = 1 ; j < userInput ; j++){
+                    document.write(`${i} * ${j} = ${i * j}`)
+                }
+            }
+        }
+    </script>
+</body>
+</html>

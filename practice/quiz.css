@@ -1,0 +1,26 @@
+.quiz-container-body{
+    display: flex;
+    justify-content: center;
+    margin: 200px;
+}
+.quiz-container{
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    background-color: rgba(147, 166, 207, 0.623);
+    border: 1px solid black;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+.quiz-grid{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 20px;
+}
+.quiz-grid button{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    border: none;
+    border: 1px solid black;
+    cursor: pointer;
+}

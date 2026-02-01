@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance function</title>
+</head>
+<body>
+    <script>
+        /*
+        const function1 = () => {
+            console.log('Hello')
+        }
+        function1()
+
+        function add(num1,num2){
+            console.log(num1 + num2)
+        }
+        add(3,7)
+
+        const obj = {
+            name : 'vishnu',
+            fun : function add(num1,num2){
+                console.log(num1 + num2)
+            }
+        }
+        console.log(obj.name)
+        obj.fun(4,7)
+        //use paramter as function
+        function fun(param){
+            param()
+        }
+        fun(function(){
+            console.log('Vanakamuda mapla')
+        })
+        setTimeout(()=>{
+            document.write('Good Bad Ugly' + " ")
+            document.write('Vidamuyarchi')
+        },3000)
+        
+        [
+            'Vidamuyarchi',
+            'Good Bad Ugly',
+            'GOAT'
+        ].forEach((value) => {
+            if(value === 'Good Bad Ugly'){
+                return;
+            }
+            console.log(value)
+        })*/
+
+        console.log([1,-5,9].filter((value,index) =>{
+           /* if(value >=0){
+                return true
+            }
+            else{
+                return false
+            }
+            */
+            return value >= 0
+        }))
+
+        //other version
+
+        console.log([1,-5,9].filter(value => value >= 0 ))
+
+        console.log([2,3,4].map((value,index) =>{
+            return value * 10
+        }))
+
+        //other version
+
+        console.log([2,3,4].map(value => value * 10))
+        
+    </script>
+</body>
+</html>
